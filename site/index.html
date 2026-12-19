@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Startech Business</title>
+<meta name="claude:search" content="Site vitrine sombre d'une entreprise réseau qui vend des comptes VPN pour routeurs MikroTik et un Mikhmon Web en ligne pour gérer les tickets hotspot. On y voit les services, le fonctionnement en trois étapes, les tarifs en FCFA par crédits et un contact WhatsApp. Page d'accueil, landing page, site commercial.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0f0d;--bg2:#111815;--line:#1f2a25;--ink:#eef3f0;--mute:#9db0a7;--green:#22c55e;--gold:#f5b21b;--deep:#06281a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(34px,5.2vw,54px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:20px}
+p{margin:0 0 1em;color:var(--mute)}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:rgba(11,15,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:20px;height:64px}
+.logo{font:700 20px "Space Grotesk";text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo b{color:var(--green)}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px}
+.links a{text-decoration:none;color:var(--mute)}.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid transparent}
+.btn.g{background:var(--green);color:#03150b}.btn.g:hover{background:#3ddc75}
+.btn.o{border-color:var(--line);color:var(--ink)}.btn.o:hover{border-color:var(--green)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(max-width:760px){.links{display:none}nav .btn{margin-left:auto;padding:0 14px}}
+.hero{background:radial-gradient(1200px 500px at 80% 20%,#0f3b26 0,transparent 60%),var(--bg);padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center}
+.hero p.lead{font-size:18px;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hero svg{width:100%;height:auto}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+section{padding:72px 0}
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:26px}
+.alt .card{background:#0d1310}
+.card ul{margin:0;padding-left:18px;color:var(--mute)}.card li{margin:4px 0}
+.ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--deep);margin-bottom:16px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:s}
+@media(max-width:900px){.steps{grid-template-columns:1fr}}
+.step{border-top:3px solid var(--green);padding-top:18px}
+.step b{display:block;font:700 40px "Space Grotesk";color:var(--gold);line-height:1}
+.price{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:900px){.price{grid-template-columns:1fr}}
+.big{font:700 clamp(40px,6vw,64px) "Space Grotesk";color:var(--green);line-height:1}
+.big small{font-size:18px;color:var(--mute);font-weight:500}
+table{width:100%;border-collapse:collapse}
+th,td{padding:14px 10px;border-bottom:1px solid var(--line);text-align:left}
+th{color:var(--mute);font-weight:600;font-size:14px}
+td.n{font-family:"Space Grotesk";font-weight:700}
+td.gold{color:var(--gold)}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px;min-height:30px}
+details p{margin-top:10px}
+.contact{background:var(--green);color:#03150b}
+.contact p{color:#0a3a20}
+.contact .wrap{display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between}
+.contact .btn{background:#03150b;color:var(--ink)}
+footer{padding:28px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#top"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#22c55e"/><path d="M9 19c3-6 9-6 12 0M12 15.5c2-2.5 4-2.5 6 0" stroke="#03150b" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="15" cy="21" r="2" fill="#03150b"/></svg>Startech <b>Business</b></a>
+  <div class="links"><a href="#services">Services</a><a href="#fonctionnement">Fonctionnement</a><a href="#tarifs">Tarifs</a><a href="#faq">Questions</a><a href="#contact">Contact</a></div>
+  <a class="btn g" href="https://app.startech-pro.com">Espace client</a>
+</nav></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div>
+    <h1>VPN et Mikhmon Web pour vos routeurs MikroTik</h1>
+    <p class="lead">Accédez à vos routeurs de partout, gérez vos tickets hotspot en ligne et rechargez par Orange Money ou Moov Money. Une plateforme pensée pour les zones WiFi du Burkina Faso.</p>
+    <div class="cta"><a class="btn g" href="https://app.startech-pro.com">Créer mon compte</a><a class="btn o" href="#tarifs">Voir les tarifs</a></div>
+  </div>
+  <svg viewBox="0 0 560 400" role="img" aria-label="Un routeur MikroTik relié par un tunnel VPN au serveur Startech, et un téléphone qui affiche les ventes de tickets">
+    <defs><linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#f5b21b"/></linearGradient></defs>
+    <path d="M150 270 C250 270 250 120 380 120" stroke="url(#t)" stroke-width="16" fill="none" stroke-linecap="round" opacity=".25"/>
+    <path d="M150 270 C250 270 250 120 380 120" stroke="url(#t)" stroke-width="3" fill="none" stroke-dasharray="10 9"/>
+    <text x="232" y="210" fill="#9db0a7" font-family="Inter" font-size="13" transform="rotate(-38 232 210)">tunnel chiffré</text>
+    <g transform="translate(30 240)">
+      <rect width="190" height="64" rx="10" fill="#1a2420" stroke="#2c3b34"/>
+      <rect x="14" y="16" width="40" height="8" rx="2" fill="#22c55e"/>
+      <g fill="#0b0f0d">
+        <rect x="70" y="30" width="16" height="18" rx="2"/><rect x="92" y="30" width="16" height="18" rx="2"/><rect x="114" y="30" width="16" height="18" rx="2"/><rect x="136" y="30" width="16" height="18" rx="2"/><rect x="158" y="30" width="16" height="18" rx="2"/>
+      </g>
+      <g fill="#22c55e"><circle cx="78" cy="22" r="2.5"/><circle cx="100" cy="22" r="2.5"/><circle cx="122" cy="22" r="2.5" fill="#f5b21b"/></g>
+      <text x="0" y="92" fill="#eef3f0" font-family="Space Grotesk" font-size="16" font-weight="700">Votre routeur</text>
+      <text x="0" y="112" fill="#9db0a7" font-family="Inter" font-size="13">zone WiFi, hotspot</text>
+    </g>
+    <g transform="translate(330 40)">
+      <rect width="120" height="150" rx="12" fill="#13201a" stroke="#22c55e"/>
+      <g fill="#0b0f0d"><rect x="14" y="16" width="92" height="24" rx="5"/><rect x="14" y="48" width="92" height="24" rx="5"/><rect x="14" y="80" width="92" height="24" rx="5"/></g>
+      <g fill="#22c55e"><circle cx="26" cy="28" r="4"/><circle cx="26" cy="60" r="4"/><circle cx="26" cy="92" r="4" fill="#f5b21b"/></g>
+      <text x="0" y="178" fill="#eef3f0" font-family="Space Grotesk" font-size="16" font-weight="700">Serveur Startech</text>
+      <text x="0" y="198" fill="#9db0a7" font-family="Inter" font-size="13">VPN et Mikhmon Web</text>
+    </g>
+    <g transform="translate(470 190)">
+      <rect width="80" height="150" rx="14" fill="#0b0f0d" stroke="#2c3b34" stroke-width="3"/>
+      <rect x="8" y="14" width="64" height="122" rx="6" fill="#111815"/>
+      <text x="14" y="34" fill="#9db0a7" font-family="Inter" font-size="9">Ventes du jour</text>
+      <text x="14" y="54" fill="#f5b21b" font-family="Space Grotesk" font-size="15" font-weight="700">FCFA</text>
+      <g fill="#22c55e"><rect x="14" y="110" width="8" height="18" rx="2"/><rect x="26" y="96" width="8" height="32" rx="2"/><rect x="38" y="102" width="8" height="26" rx="2"/><rect x="50" y="84" width="8" height="44" rx="2"/></g>
+    </g>
+    <path d="M450 160 L500 190" stroke="#2c3b34" stroke-width="3" stroke-dasharray="4 6"/>
+  </svg>
+</div></div>
+
+<section id="services"><div class="wrap">
+  <h2>Trois services, un seul compte</h2>
+  <p>Vous achetez chaque service pour le nombre de mois voulu, avec les crédits de votre compte.</p>
+  <div class="grid" style="margin-top:28px">
+    <div class="card">
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+      <h3>VPN pour routeur</h3>
+      <p>Reliez votre MikroTik au serveur Startech, même sans adresse IP publique.</p>
+      <ul><li>WireGuard, SSTP, L2TP ou OpenVPN</li><li>Script prêt à coller dans le terminal</li><li>Installation en une seule commande</li></ul>
+    </div>
+    <div class="card">
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5b21b" stroke-width="2"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M7 13l3-3 3 2 4-4"/></svg></div>
+      <h3>Mikhmon Web en ligne</h3>
+      <p>Gérez votre hotspot depuis un navigateur, sans ordinateur allumé chez vous.</p>
+      <ul><li>Création et impression des tickets</li><li>Profils 4 heures, jour, semaine, mois</li><li>Rapports de ventes en FCFA</li></ul>
+    </div>
+    <div class="card">
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div>
+      <h3>Accès à distance</h3>
+      <p>Administrez vos routeurs clients depuis n'importe où, à travers le VPN.</p>
+      <ul><li>Winbox et WebFig à distance</li><li>Port API pour Mikhmon</li><li>Un jeu de ports réservé par routeur</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="fonctionnement" class="alt"><div class="wrap">
+  <h2>Comment ça marche</h2>
+  <div class="steps" style="margin-top:28px">
+    <div class="step"><b>1</b><h3>Créez votre compte</h3><p>Inscription gratuite avec votre e-mail ou votre compte Google.</p></div>
+    <div class="step"><b>2</b><h3>Rechargez vos crédits</h3><p>Payez par Orange Money ou Moov Money. Vos crédits arrivent sur votre compte après validation.</p></div>
+    <div class="step"><b>3</b><h3>Activez un service</h3><p>Choisissez le service et la durée. Vous recevez le script ou vos accès tout de suite.</p></div>
+  </div>
+</div></section>
+
+<section id="tarifs"><div class="wrap price">
+  <div>
+    <h2>Tarifs simples, en crédits</h2>
+    <p>1 crédit = 50 FCFA. Chaque service coûte 10 crédits par mois.</p>
+    <div class="big">500 FCFA <small>/ mois par service</small></div>
+    <p style="margin-top:18px">VPN, Mikhmon Web ou accès à distance : même prix. Prenez plusieurs mois d'un coup si vous voulez.</p>
+    <div class="cta"><a class="btn g" href="https://app.startech-pro.com">Recharger mon compte</a></div>
+  </div>
+  <div class="card">
+    <h3>Packs de recharge</h3>
+    <table>
+      <thead><tr><th>Pack</th><th>Crédits</th><th>Prix</th></tr></thead>
+      <tbody id="packs"></tbody>
+    </table>
+  </div>
+</div></section>
+
+<section id="faq" class="alt"><div class="wrap" style="max-width:860px">
+  <h2>Questions fréquentes</h2>
+  <details><summary>Quels routeurs sont compatibles ?</summary><p>Les routeurs MikroTik sous RouterOS 6 et 7. WireGuard demande RouterOS 7.</p></details>
+  <details><summary>Ai-je besoin d'une adresse IP publique ?</summary><p>Non. Le VPN part de votre routeur vers notre serveur, donc il marche aussi derrière Starlink ou un modem 4G.</p></details>
+  <details><summary>Comment installer le VPN sur mon routeur ?</summary><p>Après l'achat, votre espace client affiche une commande. Collez-la dans le terminal de Winbox et le routeur se configure seul.</p></details>
+  <details><summary>Que se passe-t-il à l'expiration ?</summary><p>Le service s'arrête à la date affichée dans votre espace client. Renouvelez-le avant pour ne pas couper vos clients.</p></details>
+  <details><summary>Comment payer ?</summary><p>Par Orange Money ou Moov Money, depuis votre espace client. Pour toute question sur un paiement, écrivez-nous sur WhatsApp.</p></details>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <div><h2>Une question ? Écrivez-nous</h2><p>Startech Business, Kaya, Burkina Faso. Réponse sur WhatsApp au +226 70 60 81 48.</p></div>
+  <a class="btn" href="https://wa.me/22670608148">Écrire sur WhatsApp</a>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="y"></span> Startech Business, Kaya</span><span>+226 70 60 81 48 · +226 76 87 50 52</span></div></footer>
+
+<script>
+(function(){
+  var packs=[["Découverte",20,1000],["Standard",50,2500],["Pro",100,5000],["Revendeur",200,10000]];
+  function f(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g," ");}
+  var rows=packs.map(function(p){return "<tr><td>"+p[0]+"</td><td class=\"n\">"+p[1]+"</td><td class=\"n gold\">"+f(p[2])+" FCFA</td></tr>";});
+  document.getElementById("packs").innerHTML=rows.join("");
+  document.getElementById("y").textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
